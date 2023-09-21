@@ -41,4 +41,17 @@
 }`
 
 
+localhost:5000/lider/listar
+
+`[
+    {
+        "lider_de_projeto_id": 1,
+        "nome": "Líder de Projeto 1"
+    },
+    {
+        "lider_de_projeto_id": 2,
+        "nome": "Líder de Projeto 2"
+    }
+]`
+
 
