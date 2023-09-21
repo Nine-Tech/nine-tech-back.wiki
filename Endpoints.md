@@ -40,8 +40,9 @@
     "id": 1
 }`
 
+## LIDER DE PROJETO
 
-localhost:5000/lider/listar
+**get (captura todos os lideres de projeto cadastrados) -> localhost:5000/lider/listar**
 
 `[
     {
