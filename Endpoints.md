@@ -1,5 +1,5 @@
 # PROJETO
-## get (captura todos os projetos criados) -> localhost:5000/projeto/listar
+**get (captura todos os projetos criados) -> localhost:5000/projeto/listar**
 `[
     {
         "nome": "Carro",
@@ -16,4 +16,6 @@
         "id": 1
     }
 ]`
+
+
 
