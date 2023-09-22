@@ -23,7 +23,7 @@
     "id": 1
 }`
 
-**post (adicionar linha WBE) -> localhost:5000/wbe/adicionarLinha
+**post (adicionar linha WBE) -> localhost:5000/wbe/adicionarLinha**
 
 `{
     "wbe": "Booba",
@@ -46,7 +46,7 @@
     "id": 10
 }`
 
-**delete (deleta uma linha wbe, e retorna a planilha com a linha deletada do projeto_id) -> localhost:5000/wbe/delete/{wbeId}
+**delete (deleta uma linha wbe, e retorna a planilha com a linha deletada do projeto_id) -> localhost:5000/wbe/delete/{wbeId}**
 
 `{
     "tabelaNova": [
@@ -133,7 +133,7 @@
     ]
 }`
 
-**post (lista as linhas wbes relacionadas ao projeto_id informado) -> http://localhost:5000/wbe/listarPorProjetoId
+**post (lista as linhas wbes relacionadas ao projeto_id informado) -> http://localhost:5000/wbe/listarPorProjetoId**
 
 `[
     {
