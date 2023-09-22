@@ -1,6 +1,6 @@
-## WBEs
+# WBEs
 
-**put  (Atualizar linha completa do WBE)  -> localhost:5000/wbe/atualizar/{wbeId}**
+### **put  (Atualizar linha completa do WBE)  -> localhost:5000/wbe/atualizar/{wbeId}**
 
 _EXEMPLO DE JSON ENVIADO_
 
@@ -35,7 +35,7 @@ _RESPOSTA_
     "id": 1
 }`
 
-**post (adicionar linha WBE) -> localhost:5000/wbe/adicionarLinha**
+### **post (adicionar linha WBE) -> localhost:5000/wbe/adicionarLinha**
 
 _EXEMPLO DE JSON ENVIADO_
 
@@ -70,7 +70,7 @@ _RESPOSTA_
     "id": 10
 }`
 
-**delete (deleta uma linha wbe, e retorna a planilha com a linha deletada do projeto_id) -> localhost:5000/wbe/delete/{wbeId}**
+### **delete (deleta uma linha wbe, e retorna a planilha com a linha deletada do projeto_id) -> localhost:5000/wbe/delete/{wbeId}**
 
 _RESPOSTA_
 
@@ -159,7 +159,7 @@ _RESPOSTA_
     ]
 }`
 
-**post (lista as linhas wbes relacionadas ao projeto_id informado) -> http://localhost:5000/wbe/listarPorProjetoId**
+### **post (lista as linhas wbes relacionadas ao projeto_id informado) -> http://localhost:5000/wbe/listarPorProjetoId**
 
 _EXEMPLO DE JSON ENVIADO_
 
