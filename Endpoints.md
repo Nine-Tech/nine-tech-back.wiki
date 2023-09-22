@@ -16,6 +16,10 @@
     }
 ]`
 
+**put (atualiza qualquer dado de um projeto) -> localhost:5000/projeto/atualizar/{id}**
+
+``
+
 ## PACOTES
 **post (para onde se envia o excel) -> localhost:5000/upload/criarWBS**
 
