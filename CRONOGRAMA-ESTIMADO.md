@@ -98,7 +98,7 @@ Modelo de JSON que precisa ser enviado:
 
 MOSTRAR CRONOGRAMA POR ID DE PROJETO - **GET** [http://localhost:5000/cronograma/cronograma-por-wbe/{idProjeto}]
 
-Retorna um array com as porcentagens estimadas daquele projeto:
+Retorna um array com as porcentagens estimadas daquele projeto para cada ID de WBE:
 ```
 {
     "1": {
