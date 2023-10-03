@@ -1,12 +1,9 @@
-CRIAR CRONOGRAMA PLANEJADO - **POST** [http://localhost:5000/cronograma/criar]
+CRIAR CRONOGRAMA PLANEJADO - **POST** [http://localhost:5000/cronograma/{projeto_id}]
 
 Modelo de JSON que precisa ser enviado:
 
 ```
 {
-    "projeto": {
-        "id": 4
-    },
     "porcentagens": [
         [
             0,
@@ -96,7 +93,7 @@ Modelo de JSON que precisa ser enviado:
 }
 ```
 
-MOSTRAR CRONOGRAMA POR ID DE PROJETO - **GET** [http://localhost:5000/cronograma/cronograma-por-wbe/{idProjeto}]
+MOSTRAR CRONOGRAMA POR ID DE PROJETO - **GET** [http://localhost:5000/cronograma/{projeto_id}]
 
 Retorna um array com as porcentagens estimadas daquele projeto para cada ID de WBE:
 ```
@@ -107,13 +104,13 @@ Retorna um array com as porcentagens estimadas daquele projeto para cada ID de W
             0,
             0,
             0,
-            10,
-            20,
-            30,
-            40,
-            50,
-            60,
-            85,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            95,
             100
         ],
         "nome": " 1.1 Air Vehicle"
@@ -124,14 +121,14 @@ Retorna um array com as porcentagens estimadas daquele projeto para cada ID de W
             0,
             0,
             0,
-            10,
-            20,
-            30,
-            40,
-            50,
-            60,
-            85,
-            100
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
         ],
         "nome": "    1.1.1 Airframe"
     },
@@ -141,14 +138,14 @@ Retorna um array com as porcentagens estimadas daquele projeto para cada ID de W
             0,
             0,
             0,
-            10,
-            20,
-            30,
-            40,
-            50,
-            60,
-            85,
-            100
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
         ],
         "nome": "    1.1.2 Propulsion"
     },
@@ -158,14 +155,14 @@ Retorna um array com as porcentagens estimadas daquele projeto para cada ID de W
             0,
             0,
             0,
-            10,
-            20,
-            30,
-            40,
-            50,
-            60,
-            85,
-            100
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
         ],
         "nome": "    1.1.3 Communications"
     },
@@ -175,14 +172,14 @@ Retorna um array com as porcentagens estimadas daquele projeto para cada ID de W
             0,
             0,
             0,
-            10,
-            20,
-            30,
-            40,
-            50,
-            60,
-            85,
-            100
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
         ],
         "nome": " 1.2 Payload"
     },
@@ -192,31 +189,28 @@ Retorna um array com as porcentagens estimadas daquele projeto para cada ID de W
             0,
             0,
             0,
-            10,
-            20,
-            30,
-            40,
-            50,
-            60,
-            96,
-            100
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
         ],
         "nome": " 1.3 Ground Segment"
     }
 }
 ```
 
-DELETAR CRONOGRAMAS POR ID DE PROJETO - **DELETE** [http://localhost:5000/cronograma/deletar/{projetoId}]
+DELETAR CRONOGRAMAS POR ID DE PROJETO - **DELETE** [http://localhost:5000/cronograma/{projeto_id}]
 
-Possíveis retornos: 'Cronogramas do projeto foram deletados com sucesso.'
+Possíveis retornos: "Cronograma excluído com sucesso para o projeto ID: " + projeto_id"
 
-ATUALIZAR CRONOGRAMA - **PUT** [http://localhost:8080/cronograma/atualizar]
+ATUALIZAR CRONOGRAMA - **PUT** [http://localhost:5000/cronograma/{projeto_id}]
 
 ```
 {
-    "projeto": {
-        "id": 4
-    },
     "porcentagens": [
         [
             0,
@@ -289,15 +283,15 @@ ATUALIZAR CRONOGRAMA - **PUT** [http://localhost:8080/cronograma/atualizar]
             100
         ],
         [
-            0,
-            0,
-            0,
-            0,
-            10,
-            20,
-            30,
-            40,
-            50,
+            15,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
             100,
             100,
             100
